@@ -15,7 +15,7 @@ Open to **internships and junior roles** in computer networking, cybersecurity, 
 ## Focus Areas
 
 * **Computer Networks:** Network design, simulation, and troubleshooting using **Cisco Packet Tracer**, configuring dynamic routing (**OSPF**), **DHCP**, **QoS** traffic policing, and **TCP/UDP** socket communication.
-* **Cybersecurity:** Cisco Networking Academy training in cybersecurity and IoT, with practical foundations in network security concepts, **JWT (HS256)** token tooling in Python, and data protection principles.
+* **Cybersecurity:** Cisco Networking Academy training in cybersecurity and IoT, with practical foundations in network security concepts and data protection principles.
 * **Systems & Backend:** **Linux** and **Bash** scripting (automation, process/daemon monitoring, text processing), **C** (POSIX threads, processes, signals), **Java** (Spring Boot REST APIs, concurrency), and **PostgreSQL**.
 
 ## Tech Stack & Tools
