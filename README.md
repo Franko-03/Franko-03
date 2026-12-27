@@ -4,7 +4,7 @@
 
 Open to **internships and junior roles** in computer networking, cybersecurity, IT infrastructure, or software engineering.
 
-[LinkedIn](https://www.linkedin.com/in/franco-espinola-887375385) · [Credly](https://www.credly.com/users/franco-espinola) · [Email](mailto:francoarielespinolaalvarez@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/franco-espinola-887375385) · [Credly](https://www.credly.com/users/franco-espinola) · [Email](mailto:espinolaalvarezfrancoariel@gmail.com)
 
 ---
 
@@ -37,4 +37,4 @@ Check out my **Pinned repositories** below for my featured coursework and person
 
 ## Contact
 
-Feel free to reach out for internships, junior opportunities, or collaborations via [LinkedIn](https://www.linkedin.com/in/franco-espinola-887375385) or `francoarielespinolaalvarez@gmail.com`.
+Feel free to reach out for internships, junior opportunities, or collaborations via [LinkedIn](https://www.linkedin.com/in/franco-espinola-887375385) or `espinolaalvarezfrancoariel@gmail.com`.
